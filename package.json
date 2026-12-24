@@ -1,0 +1,33 @@
+{
+  "name": "ai-model-price-bench",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to compare live multi-model LLM pricing, coding-agent cache savings, and streaming TTFT latency across OpenAI-compatible & Anthropic-compatible APIs.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "ai-model-price-bench": "./bin/ai-model-price-bench.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "llm",
+    "benchmark",
+    "ttft",
+    "ai-pricing",
+    "openai-compatible",
+    "anthropic",
+    "claude-code",
+    "deepseek",
+    "cost-calculator",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AthrunChen/ai-model-price-bench.git"
+  },
+  "homepage": "https://ainestracloud.com/?utm_source=github&utm_medium=oss&utm_campaign=ai-model-price-bench"
+}
