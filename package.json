@@ -1,6 +1,6 @@
 {
   "name": "ai-model-price-bench",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-dependency CLI to compare live multi-model LLM pricing, coding-agent cache savings, and streaming TTFT latency across OpenAI-compatible & Anthropic-compatible APIs.",
   "type": "module",
   "license": "MIT",
