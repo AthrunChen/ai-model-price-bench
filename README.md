@@ -55,6 +55,13 @@ Modern coding agents (Claude Code, Codex CLI, OpenCode, Cline, Cherry Studio, Lo
 - **Unified API & Models**: [Ainestra Cloud](https://ainestracloud.com/?utm_source=github&utm_medium=oss&utm_campaign=ai-model-price-bench)
 - **Developer Docs**: [docs.ainestracloud.com](https://docs.ainestracloud.com/?utm_source=github&utm_medium=oss&utm_campaign=ai-model-price-bench)
 
+## Related Open-Source Tools
+
+- [ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp) — MCP Server for unified image, video, music, 3D & model catalog tools
+- [ainestra-cli](https://github.com/AthrunChen/ainestra-cli) — Zero-dependency CLI for chat, image, video, music & 3D generation
+- [coding-agent-env-setup](https://github.com/AthrunChen/coding-agent-env-setup) — Unified config generator & env doctor for Claude Code, Codex, OpenCode, CCR, Cline & HyperFrames
+- [storyboard-asset-kit](https://github.com/AthrunChen/storyboard-asset-kit) — AI video storyboard, HTML timeline & batch asset CLI for HyperFrames, OpenMotion & Toonflow
+
 ## License
 
 MIT © 2026 AthrunChen
