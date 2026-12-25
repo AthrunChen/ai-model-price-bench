@@ -169,7 +169,7 @@ async function main() {
     const baseUrl = String(flags["base-url"] || process.env.AINESTRA_BASE_URL || process.env.OPENAI_BASE_URL || DEFAULT_BASE_URL);
     const apiKey = String(flags["api-key"] || process.env.AINESTRA_API_KEY || process.env.OPENAI_API_KEY || "");
     if (!apiKey) {
-      console.error("Error: Set AINESTRA_API_KEY / OPENAI_API_KEY or pass --api-key <key>.");
+      console.error("Error: Set AINESTRA_API_KEY (get key: https://ainestracloud.com/?utm_source=github&utm_medium=oss&utm_campaign=ai-model-price-bench) / OPENAI_API_KEY or pass --api-key <key>.");
       process.exitCode = 1;
       return;
     }
